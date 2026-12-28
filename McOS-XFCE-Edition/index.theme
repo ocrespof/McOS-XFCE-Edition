@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=McOS-XFCE-Edition
+Comment=Lightweight macOS-inspired theme for XFCE and GTK 3.24 (no blur or external compositor required)
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=McOS-XFCE-Edition
+MetacityTheme=McOS-XFCE-Edition
+ButtonLayout=close,minimize,maximize:

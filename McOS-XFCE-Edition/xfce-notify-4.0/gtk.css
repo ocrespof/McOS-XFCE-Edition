@@ -1,0 +1,89 @@
+#XfceNotifyWindow,
+#XfceNotifyWindow.osd {
+    font-family: "SF Pro Text", "Inter", "Cantarell", "Noto Sans", "DejaVu Sans", sans-serif;
+    background-color: rgba(38, 40, 46, 0.92);
+    background-image: none;
+    color: #f5f7fa;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+}
+
+#XfceNotifyWindow:hover,
+#XfceNotifyWindow.osd:hover {
+    background-color: rgba(48, 50, 56, 0.94);
+    border-color: rgba(255, 255, 255, 0.22);
+}
+
+#XfceNotifyWindow label#summary,
+#XfceNotifyWindow.osd label#summary {
+    font-weight: bold;
+    color: #f5f7fa;
+}
+
+#XfceNotifyWindow label#body,
+#XfceNotifyWindow.osd label#body {
+    color: #dfe3eb;
+}
+
+#XfceNotifyWindow button,
+#XfceNotifyWindow.osd button {
+    background-image: none;
+    background-color: #3d4046;
+    color: #f5f7fa;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 6px;
+    padding: 4px 10px;
+}
+
+#XfceNotifyWindow button:hover,
+#XfceNotifyWindow.osd button:hover {
+    background-color: #2463c7;
+    border-color: #1d52a8;
+    color: #ffffff;
+}
+
+#XfceNotifyWindow button:focus,
+#XfceNotifyWindow.osd button:focus {
+    outline-style: solid;
+    outline-width: 2px;
+    outline-offset: 1px;
+    outline-color: #6aa6f8;
+    -gtk-outline-radius: 6px;
+}
+
+#XfceNotifyWindow button:active,
+#XfceNotifyWindow.osd button:active {
+    background-color: #17438a;
+    border-color: #17438a;
+    color: #ffffff;
+}
+
+#XfceNotifyWindow button:disabled,
+#XfceNotifyWindow.osd button:disabled {
+    background-color: #33353b;
+    color: #9a9aa4;
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+#XfceNotifyWindow progressbar,
+#XfceNotifyWindow.osd progressbar {
+    min-height: 6px;
+    border-radius: 3px;
+}
+
+#XfceNotifyWindow progressbar trough,
+#XfceNotifyWindow.osd progressbar trough {
+    background-color: #25272b;
+    background-image: none;
+    border: none;
+    border-radius: 3px;
+}
+
+#XfceNotifyWindow progressbar progress,
+#XfceNotifyWindow.osd progressbar progress {
+    background-image: none;
+    background-color: #2463c7;
+    border: none;
+    border-radius: 3px;
+    box-shadow: none;
+}
